@@ -47,6 +47,10 @@ advaetarides.github.io/
 │   ├── _template.html      ← Copy this to create new articles
 │   ├── three-ts.html       ← Article
 │   └── fits.html           ← Article
+├── rides/                  ← GENERATED from the Obsidian vault (do not hand-edit)
+│   ├── index.html          ← Rides landing
+│   ├── nc500/              ← NC500 overview + 8 day pages
+│   └── forgotten-roads/    ← index, routes/ (26), villages/ (99)
 ├── tools/
 │   ├── index.html          ← Tools listing
 │   └── fits.html           ← FITS calculator
@@ -131,6 +135,10 @@ git commit -m "Add article: Your Title"
 git push
 ```
 Live in ~1 minute.
+
+## How to Update the Rides Section
+
+`rides/` is generated from the Obsidian vault by `../tools/build_rides.py` (outside this repo). Edit the notes in `~/llm-kb/advaetaRides/Rides/`, then run `python3 -I ../tools/build_rides.py` and commit the result. Production-only sections (YouTube titles, storyline, filming checklist, research sheet) and booking details are left out of the public pages.
 
 ## How to Add a New Vlog Episode
 
