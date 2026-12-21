@@ -31,3 +31,5 @@ details.callout summary { cursor:pointer; font-family:var(--font-heading); color
 .route-link:hover { border-color:var(--bronze); transform:translateX(4px); }
 .route-link span { display:block; font-family:var(--font-heading); letter-spacing:2px; font-size:0.85rem; color:var(--bronze); }
 .route-link small { display:block; margin-top:6px; color:var(--muted); font-size:1rem; }
+
+h4 { font-family:var(--font-heading); color:var(--bronze); letter-spacing:2px; font-size:1rem; margin:26px 0 8px; }
