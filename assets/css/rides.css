@@ -62,3 +62,13 @@ h4 { font-family:var(--font-heading); color:var(--bronze); letter-spacing:2px; f
 .stop li > ol { list-style:decimal; margin:6px 0 2px 1.8em; padding:0; }
 .stop li > ol > li { margin-bottom:5px; padding-left:6px; }
 .stop li > ol > li::marker { color:var(--bronze); font-weight:700; }
+
+/* "Open in Michi" share box on route pages */
+.michi-share { border:1px solid var(--bronze-dim); border-left:3px solid var(--bronze); background:linear-gradient(135deg, rgba(196,148,74,0.08), rgba(12,12,12,0.9)); padding:16px 20px; margin:22px 0; }
+.michi-share strong { font-family:var(--font-heading); letter-spacing:2px; font-size:0.85rem; color:var(--bronze); text-transform:uppercase; }
+.michi-share p { margin:8px 0; }
+.michi-share small { color:var(--muted); }
+.michi-btn, .michi-alt, .michi-copy { display:inline-block; margin:4px 8px 4px 0; padding:8px 14px; font-family:var(--font-heading); font-size:0.7rem; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; cursor:pointer; }
+.michi-btn { background:var(--bronze); color:var(--black); border:1px solid var(--bronze); }
+.michi-alt, .michi-copy { background:transparent; color:var(--bronze); border:1px solid var(--bronze-dim); }
+.michi-btn:hover, .michi-alt:hover, .michi-copy:hover { border-color:var(--bronze); }
